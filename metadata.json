@@ -1,0 +1,6 @@
+{
+  "name": "Game Petualangan Sederhana",
+  "description": "Game petualangan RPG berbasis teks interaktif dengan eksplorasi, pertarungan, inventaris, dan statistik karakter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
